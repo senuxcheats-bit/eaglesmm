@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EAGLE CONTENT</title>
+
+<style>
+:root {
+    --bg: #ffffff;
+    --text: #111;
+    --card: #f5f5f5;
+}
+
+body.dark {
+    --bg: #0d1117;
+    --text: #ffffff;
+    --card: #161b22;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+header {
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    background: var(--card);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.toggle {
+    cursor: pointer;
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+code {
+    display: block;
+    background: black;
+    color: lime;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EAGLE CONTENT</div>
+    <div class="toggle" onclick="toggleMode()">🌙 Mode</div>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h1>How to Host Website on Vercel (Free)</h1>
+        <p>Step by step guide to host your website for free using Vercel.</p>
+    </div>
+
+    <div class="card">
+        <h2>Step 1: Create Website Files</h2>
+        <p>Create index.html file and add your code.</p>
+    </div>
+
+    <div class="card">
+        <h2>Step 2: Upload to GitHub</h2>
+        <p>Push your code to GitHub repository.</p>
+    </div>
+
+    <div class="card">
+        <h2>Step 3: Connect Vercel</h2>
+        <p>Login to Vercel and import your GitHub repo.</p>
+    </div>
+
+    <div class="card">
+        <h2>Step 4: Deploy</h2>
+        <p>Your site will be live instantly 🚀</p>
+
+        <code>
+git init
+git add .
+git commit -m "first commit"
+git push
+        </code>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 EAGLE CONTENT
+</footer>
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
